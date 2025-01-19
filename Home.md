@@ -8,4 +8,4 @@
 
 # Status
 
-** as of 2025-01-19 Work in progress, but I use it personally as is now in git without any major issues **
+_as of 2025-01-19 Work in progress, but I use it personally as is now in git without any major issues_
