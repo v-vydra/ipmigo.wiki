@@ -1,4 +1,4 @@
-**This project is an for of https://github.com/k-sone/ipmigo.**
+**This project is an fork of https://github.com/k-sone/ipmigo.**
 
 # New functionality:
 
