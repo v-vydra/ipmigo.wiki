@@ -1,4 +1,4 @@
-**# This project is an for of https://github.com/k-sone/ipmigo.**
+** This project is an for of https://github.com/k-sone/ipmigo.**
 
 # New functionality:
 
@@ -8,4 +8,4 @@
 
 # Status
 
-**as of 2025-01-19 Work in progress, but I use it personally as is now in git without any major issues **
+** as of 2025-01-19 Work in progress, but I use it personally as is now in git without any major issues **
