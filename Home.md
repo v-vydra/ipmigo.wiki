@@ -4,7 +4,9 @@
 
 1. Fixed Wrong Command Code results codes and some weak warnings in original project
 2. Added new base IPMI functionality (Chassis power control, FRU Area processing,..)
-3. Added Wistron's OpenBMC access to I2C cia IPMI 
+3. Added Wistron's OpenBMC 
+  * access to I2C via IPMI  
+  * FAN Speed Control
 
 # IPMI DOCs
 [Platform Management FRU Information Storage Definition v1.0](https://www.intel.com/content/dam/www/public/us/en/documents/specification-updates/ipmi-platform-mgt-fru-info-storage-def-v1-0-rev-1-3-spec-update.pdf)  
@@ -14,4 +16,4 @@
 
 # Status
 
-_as of 2025-01-19 Work in progress, but I use it personally as is now in git without any major issues_
+_as of 2025-01-19 Work in progress, but I use it personally as it is now in git without any major issues_
