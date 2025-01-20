@@ -7,8 +7,10 @@
   * Chassis power control
   * FRU Area/data processing (Internel,Board and Product) [ToDo: Chassis ans MultiRecord]
 3. Added Wistron OEM OpenBMC 
-  * access to I2C via IPMI  
+  * Access to I2C via IPMI  
   * FAN Speed Control
+  * XCVR Port EEPROM Get/Set 
+  * Firmware version retieval
 
 # IPMI DOCs
 [Platform Management FRU Information Storage Definition v1.0](https://www.intel.com/content/dam/www/public/us/en/documents/specification-updates/ipmi-platform-mgt-fru-info-storage-def-v1-0-rev-1-3-spec-update.pdf)  
