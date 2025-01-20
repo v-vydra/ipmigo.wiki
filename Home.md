@@ -6,7 +6,7 @@
 2. Added new standard IPMI functionality:
   * Chassis power control
   * FRU Area/data processing (Internel,Board and Product) [ToDo: Chassis ans MultiRecord]
-3. Added Wistron OEM OpenBMC 
+3. Added Wistron OEM OpenBMC IPMI commands for:
   * Access to I2C via IPMI  
   * FAN Speed Control
   * XCVR Port EEPROM Get/Set 
