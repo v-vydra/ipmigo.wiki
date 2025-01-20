@@ -2,9 +2,11 @@
 
 # New functionality:
 
-1. Fixed Wrong Command Code results codes and some weak warnings in original project
-2. Added new base IPMI functionality (Chassis power control, FRU Area processing,..)
-3. Added Wistron's OpenBMC 
+1. Fixed Wrong Command Code results codes and some weak warnings in original project  
+2. Added new standard IPMI functionality:
+  * Chassis power control
+  * FRU Area/data processing (Internel,Board and Product) [ToDo: Chassis ans MultiRecord]
+3. Added Wistron OEM OpenBMC 
   * access to I2C via IPMI  
   * FAN Speed Control
 
